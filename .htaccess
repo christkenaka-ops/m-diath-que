@@ -1,0 +1,4 @@
+# Si tu pointes directement sur /public, tu peux ignorer ce .htaccess
+RewriteEngine On
+RewriteRule ^$ public/ [L]
+RewriteRule (.*) public/$1 [L]
